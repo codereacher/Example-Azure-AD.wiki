@@ -2,7 +2,7 @@ This article explains how to add a guest user to Azure AD (Active Directory).
 <br>
 <br>
 
-## **Register an app in the Azure portal**
+## **Check if guest user exists in Azure AD and then add them if they don't exist**
 
 1. Navigate to [https://portal.azure.com](https://portal.azure.com) and sign in.
 
