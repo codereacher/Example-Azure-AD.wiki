@@ -14,7 +14,7 @@ This article explains how to add a guest user to Azure AD (Active Directory).
 
 5. If the user doesn’t exist, click **New guest user.**
 
-6. On the **New user** page, select **Invite user** and enter the user’s email address.
+6. On the **New user** page, select **Invite user** and then enter the user’s email address.
 
 7. Enter a personal message if needed and then click **Invite.** A guest account is now created for the user.
 
