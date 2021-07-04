@@ -18,4 +18,4 @@ This article explains how to add a guest user to Azure AD (Active Directory).
 
 7. Enter a personal message if needed and then click **Invite.** A guest account is created and an email invitation is sent to the user. The invitation is for the user to redeem their account.
 
-> Since there is now a guest account for the user, they will be searchable via the search field mentioned in step 4.
+> Since there is now an account for the user, they will be searchable via the search field mentioned in step 4.
